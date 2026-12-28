@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Text Formatting</title>
+
+    <style>
+        body {
+            border: 5px ridge #cc7777;
+            padding: 10px;
+            margin: 20px auto;
+            width: 270px;
+            height: 320px;
+        }
+
+        h2 {
+            color: turquoise;
+            text-align: center;
+        }
+
+        pre {
+            font-size: 11px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Text Formatting</h2>
+
+    <p>
+        <b><u style="color: blue;">Chemical:</u></b>
+        <i>Acid Sulfuric:</i>
+        H<sub>2</sub>SO<sub>4</sub>
+    </p>
+
+    <p>
+        <b><u style="color: blue;">Mathematical:</u></b>
+        <i>Equation:</i>
+        <span style="color: magenta;">
+            ax<sup>2</sup> + bx + c = 0
+        </span>
+    </p>
+
+    <p>
+        <b><u style="color: blue;">Technical:</u></b>
+        <span style="color: red;">Print result</span>
+    </p>
+
+    <pre><code>int num, res;
+printf("------TEST THE NUMBER IS EVEN OR ODD------");
+printf("\nEnter a number :");
+scanf("%d", &num);
+res = num % 2;
+if (res == 0)
+    printf("The number is Even");
+else
+    printf("The number is Odd");</code></pre>
+
+</body>
+</html>
